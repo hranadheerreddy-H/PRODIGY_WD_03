@@ -1,0 +1,120 @@
+# 🎮 Tic-Tac-Toe AI
+
+A modern web-based Tic-Tac-Toe game built using **HTML, CSS, and JavaScript**. The game features an **unbeatable AI opponent** powered by the **Minimax algorithm**, a **Player vs Player** mode, and a responsive, user-friendly interface with Dark/Light theme support.
+
+---
+
+## 📋 Project Description
+
+This project was developed as part of a web development assignment to demonstrate front-end development skills, JavaScript game logic, and artificial intelligence concepts.
+
+The application provides two game modes:
+- **Player vs AI** – Play against an AI powered by the Minimax algorithm.
+- **Player vs Player** – Two players can play on the same device.
+
+---
+
+## ✨ Features
+
+- 🤖 Player vs AI (Minimax Algorithm)
+- 👥 Player vs Player mode
+- 🌙 Dark / Light theme toggle
+- 🏆 Automatic winner detection
+- 🤝 Draw detection
+- 🔄 Restart game option
+- ✨ Winning cell highlight
+- 📱 Responsive design for desktop and mobile devices
+- 🎨 Modern user interface
+
+---
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Page structure
+- **CSS3** – Styling, animations, and responsive layout
+- **JavaScript (ES6)** – Game logic, DOM manipulation, and AI implementation
+
+---
+
+## 📂 Project Structure
+
+```
+tic-tac-toe/
+│── index.html
+│── style.css
+│── script.js
+└── README.md
+```
+
+---
+
+## 🚀 How to Run
+
+1. Download or clone the project.
+2. Open the project folder.
+3. Double-click **index.html** or open it in your preferred web browser.
+
+No additional software or libraries are required.
+
+---
+
+## 🎮 How to Play
+
+### Player vs AI
+- The human player always uses **X**.
+- The AI uses **O**.
+- Click any empty square to make your move.
+- The AI will automatically make its move after yours.
+- The game ends when a player gets three symbols in a row or the board is full.
+
+### Player vs Player
+- Select **Player vs Player** from the game mode menu.
+- Player X starts first.
+- Players alternate turns until a winner is determined or the game ends in a draw.
+
+---
+
+## 🧠 AI Implementation
+
+The AI uses the **Minimax Algorithm**, which evaluates every possible move and chooses the optimal one. This ensures the AI always plays the best possible move and cannot be defeated if it plays first or responds optimally.
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, the following concepts were applied:
+
+- HTML page structure
+- CSS Grid and Flexbox
+- Responsive web design
+- DOM manipulation
+- Event handling
+- JavaScript functions
+- Arrays and conditional logic
+- Artificial Intelligence using the Minimax algorithm
+- Game state management
+
+---
+
+## 🔮 Future Improvements
+
+Possible enhancements include:
+
+- 🏅 Scoreboard
+- 🔊 Sound effects
+- 🎯 Difficulty levels (Easy, Medium, Hard)
+- 💾 Save scores using Local Storage
+- 🌐 Online multiplayer mode
+- ✨ Winning line animation
+
+---
+
+## 👨‍💻 Developer
+
+Developed as part of a Web Development project using **HTML, CSS, and JavaScript**.
+
+---
+
+## 📄 License
+
+This project is intended for **educational and learning purposes**.
